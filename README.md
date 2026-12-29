@@ -28,5 +28,5 @@ Open `http://localhost:8501` in your browser.
 * `evaluation/test_predictions_n219.csv` — Held-out test set embeddings, class probabilities, and error flags ($n = 219$)
 
 ## Authors
-**Shahd Abdulhaq** — Master's Program in Business Intelligence and Data Analytics, Faculty of Graduate Studies, An-Najah National University, Nablus, Palestine (s12658743@stu.najah.edu / shahd.abdulhaq@gmail.com).
+**Shahd Abdulhaq** — Master's Program in Business Intelligence and Data Analytics, Faculty of Graduate Studies, An-Najah National University, Nablus, Palestine.
 
