@@ -2,7 +2,7 @@
 
 **Reproducible Weather Image Classification Using Local `InceptionNeXt-Atto` Embeddings and Containerized Streamlit Deployment**
 
-[[![Docker Hub](https://shields.io)](https://docker.com) ](https://hub.docker.com/repository/docker/sabdulaq/weathervision/general)
+(https://shields.io)](https://docker.com) ](https://hub.docker.com/repository/docker/sabdulaq/weathervision/general)
 
 ## Overview
 **WeatherVision AI** is an end-to-end computer vision pipeline that bridges visual prototyping in **Orange Data Mining (v3.41.0)** with reproducible, headless container deployment. Three public Kaggle weather datasets were deduplicated using cryptographic **SHA-256** and perceptual **dHash** (`Hamming distance = 0`), yielding **1,098 unique images** across four classes (`cloudy`, `rain`, `shine`, `sunrise`) split 80/20 into training ($n = 879$) and testing ($n = 219$).
