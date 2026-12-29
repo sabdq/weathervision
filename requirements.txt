@@ -1,0 +1,6 @@
+numpy==2.5.2
+scikit-learn==1.9.1
+pillow
+Orange3==3.41.0
+orange3-imageanalytics @ git+https://github.com/biolab/orange3-imageanalytics.git
+streamlit

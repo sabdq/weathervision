@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "WeatherVision AI: Headless Containerization and Digest-Pinned Deployment"
+message: "If you reference this artifact or deployment, cite the pinned container digest and model checksum."
+type: software
+authors:
+  - family-names: Abdulhaq
+    given-names: Shahd
+version: "1.0.1"
+date-released: "2026-12-29"
+repository-code: "https://github.com/sabdulaq/weathervision"
+url: "https://hub.docker.com/r/sabdulaq/weathervision"
+abstract: >-
+  Containerized headless inference build of WeatherVision AI on python:3.14-slim
+  with Orange3 3.41.0, orange3-imageanalytics (using runtime stubs for
+  Orange.canvas.config and AnyQt.QtCore in app.py), and scikit-learn 1.9.1.
+  Both :1.0.1 and :latest resolve to sha256:192dfc348daec1d7a55071f28bd5a62f06f9a0c38d6b54e9bdfc4b9f7cb83a58.
+keywords:
+  - reproducibility
+  - docker
+  - orange3
+  - weather-classification
+  - scikit-learn
